@@ -1,0 +1,4 @@
+# Docker volumes (managed by Docker, not git)
+prometheus_data/
+grafana_data/
+alertmanager_data/
